@@ -30,18 +30,18 @@ Although Artificial Intelligence and Computational Intelligence seek a similar l
 
  
 ## AI is
-Hard computing
-Binary language
-Logic based
-Either true/false
-Exclusive
+* Hard computing
+* Binary language
+* Logic based
+* Either true/false
+* Exclusive
 
 ## CI is
-Soft computing
-Natural
-Aggregation of partial truths
-Partially in set / Degree of membership
-Not exclusive
+* Soft computing
+* Natural
+* Aggregation of partial truths
+* Partially in set / Degree of membership
+* Not exclusive
 
 # Machine Learning
 The term Machine Learning was coined in 1959 by Arthur Samuel.
@@ -49,11 +49,8 @@ The term Machine Learning was coined in 1959 by Arthur Samuel.
 **Machine Learning** is, 
 * Ability to learn – progressively increase/improve performance on a specific task, with data without being explicitly programmed.
 * Ability to improve behavior based in experience
-
-Tom M Mitchell gave a more specific operational definition - A computer program is said to learn from experience E with respect to some class of task T and Performance Measure P, if its performance P at task T, improves with Experience E.
-The objective of the learner is to generalize from its experience
-
-This follows Alan Turing's proposal (in paper 'Computing Machinery and Intelligence'), in which the question "Can machines think?" is replaced with the question "Can machines do what we can do?
+* Tom M Mitchell gave a more specific operational definition - A computer program is said to learn from experience E with respect to some class of task T and Performance Measure P, if its performance P at task T, improves with Experience E.
+The objective of the learner is to generalize from its experience. This follows Alan Turing's proposal (in paper 'Computing Machinery and Intelligence'), in which the question "**Can machines think?**" is replaced with the question "**Can machines do what we do**"?
 
 ML explores the study and construction of algorithms that can learn from and make predictions on data.
 It leads to paradigm shift in programming - from a static program instructions to making data-driven prediction/decisions through building model from simple inputs/dataset
@@ -61,34 +58,39 @@ It leads to paradigm shift in programming - from a static program instructions t
 ML is used when/where designing and programming explicit algorithms with performance is difficult or infeasible
 
 ## Application 
-classification, Regression, clustering, many more...
+* Classification
+* Regression
+* Clustering
+* Recommendation
+* Anomaly Detection
+* Many many more...
 
 ## Key elements
-Representation
-Hypothesis
-Instance Space
-Instance
-Evaluation
-Optimization
+* Representation
+* Hypothesis
+* Instance Space
+* Instance
+* Evaluation
+* Optimization
 
 ## Types of ML
-Supervised/Inductive
-Unsupervised
-Semi supervised
-Reinforcement
+* Supervised/Inductive
+* Unsupervised
+* Semi supervised
+* Reinforcement
 
 ## Issues in ML
-What makes a good hypothesis?
-Algorithm that works with hypothesis space
-How to optimize
-Confidence
-Computational intractability
-Overfitting – low bias, high variance, low training error, high test error
-Underfitting – low bias, low variance, high training error, high test error
+* What makes a good hypothesis?
+* Algorithm that works with hypothesis space
+* How to optimize?
+* Confidence
+* Computational intractability
+* Overfitting – low bias, high variance, low training error, high test error
+* Underfitting – low bias, low variance, high training error, high test error
 
 ## Evaluation of Learning Algorithms
-Performance
-Error, Accuracy, Precision
-Absolute Error
-Mean Square Error
-Number of mis-classification
+* Performance
+* Error, Accuracy, Precision
+* Absolute Error
+* Mean Square Error
+* Number of mis-classification
