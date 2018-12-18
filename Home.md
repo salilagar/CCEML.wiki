@@ -2,6 +2,8 @@
 ## Project Title: Recongnize your handwritten Digits using MNIST trained CNN and MLP
 ### Students: Salil Kumar Agarwal, Udaya P
 ### Batch: Aug - Dec 2018
+### Location of code: https://github.com/salilagar/CCEML
+
 
 # Scope:
 In this project we have take the standard MNIST database of handwritten digits (0-9) and used a CNN and MLP model to tran it. The model is validated again the MNIST provide test dataset itself. We allow the user of this project to load his own handwritten digits and use the trained model to recognize the digits. The recognition of digits is also timed to get a view of overall time the model takes for inference of handwritten digits.
