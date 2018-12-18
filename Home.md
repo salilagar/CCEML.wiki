@@ -17,7 +17,7 @@ For creating a 2 or more digit number (like 34, 560 etc.) create the pixel canva
 Note: This jpg will be in RGB format and not gray scale.
 
 ## Following picture shows one sample of such an image.
-
+![](https://github.com/salilagar/CCEML/blob/master/wiki_info/report_pic.png)
 
 # Results:
 In both the CNN and MLP based trained the digits are identified properly to a fair extent (~85% - ~95% accuracy). However there are still some digits that get mis-classified. On this count both MLP and CNN model perform almost equally good. On accuracy front CNN performs better getting to almost ~95% with lesser amount in training, whereas MLP based model reaches > 90% in lesser training time.
