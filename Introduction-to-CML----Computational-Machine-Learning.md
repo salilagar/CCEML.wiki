@@ -13,14 +13,13 @@ Computational Intelligence is thus a way of performing like human beings - much 
 Pseudonyms – Natural Computing, Nature Inspired Computing, Soft Computing, Adaptive Systems
 
 # Properties
-* Adaptivity
-* Fault tolerance
 * Speed - human-like turn around
 * Error – Approximate human performance
+* Fault tolerance
 * Methods used – close to human’s way of reasoning, inexact and incomplete knowledge, control actions in adaptive way
 * Identify simple mechanisms to produce good solutions rather than producing complex mechanisms to produce an optimal solution
 * Adaptation to environment, incremental improvement in performance.
-* Use heuristics and simple rules with complex emergent behaviour
+* Use heuristics and simple rules with complex emergent behavior.
 
 # Contributing techniques
 Fuzzy logic, Neural Networks, Evolutionary Computing, Learning theory, Probabilistic Methods.
@@ -49,8 +48,9 @@ The term Machine Learning was coined in 1959 by Arthur Samuel.
 **Machine Learning** is, 
 * Ability to learn – progressively increase/improve performance on a specific task, with data without being explicitly programmed.
 * Ability to improve behavior based in experience
-* Tom M Mitchell gave a more specific operational definition - A computer program is said to learn from experience E with respect to some class of task T and Performance Measure P, if its performance P at task T, improves with Experience E.
-The objective of the learner is to generalize from its experience. This follows Alan Turing's proposal (in paper 'Computing Machinery and Intelligence'), in which the question "**Can machines think?**" is replaced with the question "**Can machines do what we do**"?
+* Tom M Mitchell gave a more specific operational definition - A computer program is said to learn from **Experience E** with respect to some class of **Task T** and **Performance Measure P**, if its performance P at task T, improves with Experience E. The objective of the learner is to generalize from its experience. 
+
+This follows Alan Turing's proposal (in paper 'Computing Machinery and Intelligence'), in which the question "**Can machines think?**" is replaced with the question "**Can machines do what we do**"?
 
 ML explores the study and construction of algorithms that can learn from and make predictions on data.
 It leads to paradigm shift in programming - from a static program instructions to making data-driven prediction/decisions through building model from simple inputs/dataset
